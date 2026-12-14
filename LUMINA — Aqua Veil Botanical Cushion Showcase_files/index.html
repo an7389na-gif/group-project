@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<!-- saved from url=(0034)http://127.0.0.1:4173/cushion.html -->
+<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMINA — Aqua Veil Botanical Cushion Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/styles.css">
+  <style>
+    /* ======================================================================
+       Page 2: Cushion Showcase Specific Editorial Styles
+       ====================================================================== */
+
+    /* Sage-Inspired Editorial Hero */
+    .cushion-hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding-top: 124px;
+      padding-bottom: 36px;
+      overflow: hidden;
+    }
+
+    .cushion-hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .cushion-hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 68% 35%;
+      filter: saturate(0.95) brightness(1.02);
+    }
+
+    .cushion-hero-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(235, 245, 247, 0.72) 0%, rgba(235, 245, 247, 0.25) 45%, rgba(255, 255, 255, 0) 75%),
+        linear-gradient(180deg, rgba(210, 235, 240, 0.22) 0%, rgba(246, 245, 240, 0.05) 55%, rgba(246, 245, 240, 0.94) 97%, var(--bg-ivory) 100%);
+    }
+
+    .hero-top-tag {
+      position: relative;
+      z-index: 3;
+      max-width: 440px;
+      margin-bottom: 24px;
+      padding: 18px 22px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.56);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.78);
+      box-shadow: 0 12px 30px rgba(72, 118, 128, 0.08);
+    }
+
+    .cushion-hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(4.8rem, 16vw, 13.8rem);
+      font-weight: 500;
+      line-height: 0.82;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.94);
+      text-shadow: 0 12px 40px rgba(102, 166, 180, 0.28);
+      margin: 0;
+      position: relative;
+      z-index: 3;
+      user-select: none;
+    }
+
+    /* Section 1: Asymmetric Product Intro (Sage "New philosophy" layout) */
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .product-orb-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+    }
+
+    .product-orb-frame {
+      position: relative;
+      width: min(460px, 100%);
+      aspect-ratio: 4 / 4.6;
+      border-radius: 36px;
+      overflow: hidden;
+      box-shadow:
+        0 28px 64px rgba(82, 135, 148, 0.22),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.72);
+      background: var(--bg-mist);
+    }
+
+    .product-orb-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.04);
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .product-orb-frame:hover img {
+      transform: scale(1.08);
+    }
+
+    .floating-caption-pill {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      padding: 14px 18px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.68);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      z-index: 4;
+    }
+
+    /* Section 2: Interactive Caustic Light Refraction Stage (3rd Photo Inspiration) */
+    .caustic-feature-box {
+      position: relative;
+      border-radius: 36px;
+      padding: 58px 46px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 22% 28%, rgba(184, 222, 230, 0.82), transparent 55%),
+        radial-gradient(circle at 78% 72%, rgba(164, 197, 158, 0.56), transparent 58%),
+        radial-gradient(circle at 52% 48%, rgba(255, 244, 220, 0.72), transparent 52%),
+        linear-gradient(135deg, #DDEEF2 0%, #D6ECE7 52%, #E4EEDB 100%);
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      box-shadow: 0 30px 75px rgba(82, 138, 150, 0.16);
+    }
+
+    .caustic-feature-grid {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: 1fr 0.95fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .caustic-center-cut {
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      aspect-ratio: 3 / 3.7;
+      box-shadow:
+        0 24px 55px rgba(59, 108, 120, 0.24),
+        0 0 42px rgba(255, 246, 224, 0.55);
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+    }
+
+    .caustic-center-cut img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.05);
+    }
+
+    .prism-spec-card {
+      background: rgba(255, 255, 255, 0.56);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      border-radius: 22px;
+      padding: 22px 24px;
+      box-shadow: 0 12px 30px rgba(72, 118, 128, 0.08);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .prism-spec-card:hover {
+      transform: translateY(-3px);
+      background: rgba(255, 255, 255, 0.78);
+    }
+
+    .prism-spec-num {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 600;
+      background: linear-gradient(120deg, #5F9FB2, #5BA899);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    /* Section 3: Trio Editorial Gallery (Sage "Pure care by nature" Layout) */
+    .trio-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.12fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .trio-portrait {
+      border-radius: 24px;
+      overflow: hidden;
+      min-height: 430px;
+      position: relative;
+      box-shadow: var(--shadow-soft);
+      background: var(--bg-mist);
+    }
+
+    .trio-portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+
+    .trio-portrait:hover img {
+      transform: scale(1.04);
+    }
+
+    .trio-label {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(12px);
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink);
+      z-index: 4;
+    }
+
+    .trio-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .trio-landscape {
+      border-radius: 22px;
+      overflow: hidden;
+      aspect-ratio: 16 / 11;
+      position: relative;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .trio-landscape img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+
+    .trio-landscape:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Section 4: Giant "new" Watermark + Shade & Finish Interactive Matrix */
+    .shade-showcase-card {
+      max-width: 1040px;
+      margin: -38px auto 0;
+      position: relative;
+      z-index: 3;
+      background: rgba(255, 255, 255, 0.76);
+      backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.88);
+      border-radius: 32px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 42px;
+      align-items: center;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .shade-preview-box {
+      position: relative;
+      border-radius: 24px;
+      padding: 24px;
+      background: linear-gradient(145deg, rgba(210, 235, 240, 0.55), rgba(214, 230, 210, 0.45));
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      text-align: center;
+    }
+
+    .shade-preview-img {
+      width: 100%;
+      aspect-ratio: 4 / 3.4;
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 18px 36px rgba(72, 118, 128, 0.16);
+    }
+
+    .shade-preview-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .shade-tint-veil {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      mix-blend-mode: soft-light;
+      opacity: 0.35;
+      transition: background-color 0.35s ease;
+    }
+
+    .swatch-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 20px 0 24px;
+    }
+
+    .shade-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 15px 9px 10px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(110, 174, 192, 0.26);
+      background: rgba(255, 255, 255, 0.72);
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink);
+      transition: all 0.25s ease;
+    }
+
+    .shade-btn:hover {
+      border-color: var(--aqua-deep);
+      transform: translateY(-1px);
+    }
+
+    .shade-btn.active {
+      border-color: #5F9FB2;
+      background: #fff;
+      box-shadow: 0 8px 20px rgba(95, 159, 178, 0.18);
+    }
+
+    .shade-circle {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.7);
+    }
+
+    .metric-bars {
+      display: grid;
+      gap: 12px;
+      margin: 20px 0 28px;
+    }
+
+    .metric-row {
+      display: grid;
+      grid-template-columns: 92px 1fr 40px;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+
+    .metric-track {
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(110, 174, 192, 0.16);
+      overflow: hidden;
+    }
+
+    .metric-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #9AD0DD, #81C8BA, #A4C59E);
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .toast-note {
+      margin-top: 12px;
+      font-size: 0.84rem;
+      color: #2D6E68;
+      font-weight: 500;
+      min-height: 22px;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .toast-note.show {
+      opacity: 1;
+    }
+
+    @media (max-width: 980px) {
+      .intro-grid,
+      .caustic-feature-grid,
+      .trio-grid,
+      .shade-showcase-card {
+        grid-template-columns: 1fr;
+      }
+      .caustic-feature-box {
+        padding: 36px 24px;
+      }
+      .trio-portrait {
+        min-height: 320px;
+      }
+      .shade-showcase-card {
+        padding: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Floating Glass Navigation -->
+  <div class="nav-wrap">
+    <nav class="floating-nav scrolled" aria-label="Primary Navigation">
+      <a href="http://127.0.0.1:4173/index.html" class="nav-brand">
+        <svg class="nav-logo-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <defs>
+            <lineargradient id="navDropGrad2" x1="6" y1="3" x2="30" y2="33" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#9AD0DD"></stop>
+              <stop offset="55%" stop-color="#81C8BA"></stop>
+              <stop offset="100%" stop-color="#A4C59E"></stop>
+            </lineargradient>
+          </defs>
+          <path d="M18 3C18 3 8 15.2 8 22.2C8 27.9 12.5 32.5 18 32.5C23.5 32.5 28 27.9 28 22.2C28 15.2 18 3 18 3Z" fill="url(#navDropGrad2)" fill-opacity="0.72"></path>
+          <path d="M27.5 14C20.5 14 15 19.3 15 26.5C21.5 26.5 27.5 21 27.5 14Z" fill="#81C8BA" fill-opacity="0.65"></path>
+          <path d="M16 28C18.5 23.5 22 19.5 26.2 15.8" stroke="#FAF8F4" stroke-width="1.4" stroke-linecap="round"></path>
+        </svg>
+        <span>LUMINA</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="http://127.0.0.1:4173/index.html">← 브랜드 소개</a></li>
+        <li><a href="http://127.0.0.1:4173/cushion.html#overview" class="active">Overview</a></li>
+        <li><a href="http://127.0.0.1:4173/cushion.html#light">Light &amp; Water</a></li>
+        <li><a href="http://127.0.0.1:4173/cushion.html#gallery">Texture</a></li>
+        <li><a href="http://127.0.0.1:4173/cushion.html#shades">Shades</a></li>
+      </ul>
+
+      <a href="http://127.0.0.1:4173/cushion.html#shades" class="nav-cta">
+        <span>컬러 선택하기</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- =======================================================================
+       HERO: Sage-Inspired Full-Bleed Editorial Hero + Live Caustic Light
+       ======================================================================= -->
+  <header class="cushion-hero caustic-stage">
+    <div class="cushion-hero-bg">
+      <img src="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/hero-skin.jpg" alt="물빛 윤광 피부를 표현한 LUMINA 신제품 에디토리얼 화보">
+    </div>
+    <canvas class="caustic-canvas caustic-overlay-soft" data-caustic-mode="soft" aria-hidden="true" width="1138" height="523"></canvas>
+    <div class="prism-glint" style="top: 28%; right: 22%;"></div>
+
+    <div class="hero-inner">
+      <div class="hero-top-tag reveal is-visible">
+        <span class="eyebrow" style="margin-bottom: 6px;">DEBUT EDITION · NEW ARRIVAL</span>
+        <p style="margin: 0; font-size: 0.96rem; color: var(--ink);">
+          <strong>루미나 아쿠아 베일 보태니컬 쿠션</strong> —<br>
+          물결 위를 스치는 햇살처럼 투명하고 맑게 차오르는 수분 결광
+        </p>
+      </div>
+
+      <h1 class="cushion-hero-title">LUMINA</h1>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       SECTION 1: Asymmetric Product Signature Intro (Sage Reference Layout)
+       ======================================================================= -->
+  <section id="overview" class="section">
+    <div class="container intro-grid">
+      <div class="reveal is-visible">
+        <span class="eyebrow">01 · AQUA VEIL BOTANICAL CUSHION</span>
+        <h2 class="editorial-h2">
+          New philosophy<br>of water-light glow
+        </h2>
+        <h3 class="editorial-h2-kr" style="font-size: 1.45rem; font-weight: 500; color: var(--ink-soft);">
+          피부 위에서 일렁이는 투명한 빛과 수분의 레이어
+        </h3>
+        <p class="lead-copy">
+          LUMINA의 첫 번째 시그니처 쿠션은 수정처럼 맑은 크리스탈 케이스 속에
+          보태니컬 수분 에센스와 미세 프리즘 파우더를 담아냈습니다.
+          두드릴수록 답답함 없이 스며들어, 방금 세안한 듯 맑고 촉촉한 윤기를 오랜 시간 유지합니다.
+        </p>
+        <p class="lead-copy" style="font-size: 0.94rem;">
+          케이스 테두리를 감싼 여린 세이지 잎사귀와 맑은 물방울의 조화처럼,
+          피부 본연의 결은 살리면서 빛이 닿는 각도마다 은은하게 빛나는 글로우 피니시를 경험해 보세요.
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px;">
+          <a href="http://127.0.0.1:4173/cushion.html#light" class="pill-btn pill-btn-primary">
+            <span>일렁이는 빛 연출 보기 ↓</span>
+          </a>
+          <a href="http://127.0.0.1:4173/index.html" class="pill-btn pill-btn-outline">
+            <span>← 브랜드 페이지로</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="product-orb-stage reveal is-visible">
+        <div class="product-orb-frame ripple-halo shimmer-card">
+          <div class="ripple-ring"></div>
+          <div class="ripple-ring delay"></div>
+          <div class="prism-glint" style="top: 24%; left: 32%;"></div>
+          <img src="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/lumina-cushion.jpg" alt="LUMINA 아쿠아 베일 보태니컬 쿠션 본품">
+          <div class="floating-caption-pill">
+            <div>
+              <span style="display: block; font-size: 0.72rem; letter-spacing: 0.12em; color: var(--aqua-deep); font-weight: 700;">
+                SPF 50+ / PA++++
+              </span>
+              <strong style="font-size: 0.92rem; color: var(--ink);">LUMINA Aqua Veil Cushion</strong>
+            </div>
+            <span style="font-size: 0.82rem; font-weight: 600; color: var(--sage-deep);">15g · Refillable</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 2: "Light Within Water" Interactive Caustic Refraction Stage
+       (Inspired by 3rd Photo's Shimmering / Undulating Prism Light)
+       ======================================================================= -->
+  <section id="light" class="section-sm">
+    <div class="container">
+      <div class="caustic-feature-box caustic-stage reveal is-visible">
+        <canvas class="caustic-canvas caustic-overlay-rich" data-caustic-mode="rich" aria-hidden="true" width="427" height="266"></canvas>
+        <div class="prism-glint" style="top: 14%; left: 16%;"></div>
+        <div class="prism-glint" style="bottom: 18%; right: 14%; animation-delay: 1.8s;"></div>
+
+        <div style="position: relative; z-index: 3; text-align: center; max-width: 640px; margin: 0 auto 40px;">
+          <span class="eyebrow" style="justify-content: center;">02 · SHIMMERING CAUSTIC REFRACTION</span>
+          <h2 class="editorial-h2-kr" style="margin-bottom: 12px;">
+            물결 위에서 일렁이는 빛의 프리즘
+          </h2>
+          <p style="margin: 0; font-size: 0.96rem; color: var(--ink-soft);">
+            투명한 수분막이 빛을 다각도로 굴절시켜 인위적인 펄감 없이도 맑게 빛나는 수분광을 완성합니다.
+            (화면 위를 마우스로 움직이면 물결의 빛이 부드럽게 반응합니다)
+          </p>
+        </div>
+
+        <div class="caustic-feature-grid">
+          <div style="display: grid; gap: 20px;">
+            <div class="prism-spec-card shimmer-card">
+              <div class="prism-spec-num">72%</div>
+              <h3 style="margin: 0 0 6px; font-size: 1rem; color: var(--ink);">Botanical Water Essence</h3>
+              <p style="margin: 0; font-size: 0.86rem; color: var(--ink-soft);">
+                수분 에센스 베이스 72%로 피부 열감을 잠재우고 속부터 맑은 보습막을 채워줍니다.
+              </p>
+            </div>
+            <div class="prism-spec-card shimmer-card">
+              <div class="prism-spec-num">Prism</div>
+              <h3 style="margin: 0 0 6px; font-size: 1rem; color: var(--ink);">Refractive Light Veil</h3>
+              <p style="margin: 0; font-size: 0.86rem; color: var(--ink-soft);">
+                햇살이 수면에 부서지듯 미세 굴절 파우더가 결점만 부드럽게 블러링합니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="caustic-center-cut shimmer-card">
+            <img src="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/lumina-cushion.jpg" alt="물결 위에서 빛나는 LUMINA 쿠션 클로즈업">
+            <div class="prism-glint" style="top: 22%; left: 30%;"></div>
+          </div>
+
+          <div style="display: grid; gap: 20px;">
+            <div class="prism-spec-card shimmer-card">
+              <div class="prism-spec-num">Micro</div>
+              <h3 style="margin: 0 0 6px; font-size: 1rem; color: var(--ink);">Fine Botanical Mesh</h3>
+              <p style="margin: 0; font-size: 0.86rem; color: var(--ink-soft);">
+                탄성 있는 촘촘한 메쉬 필터가 제형을 균일하게 걸러내 뭉침 없이 초밀착됩니다.
+              </p>
+            </div>
+            <div class="prism-spec-card shimmer-card">
+              <div class="prism-spec-num">24H</div>
+              <h3 style="margin: 0 0 6px; font-size: 1rem; color: var(--ink);">Clear Dew Lasting</h3>
+              <p style="margin: 0; font-size: 0.86rem; color: var(--ink-soft);">
+                시간이 지나도 다크닝 없이 처음 바른 그대로 맑은 상아빛 광채를 유지합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 3: Editorial Trio Grid (Sage "Pure care by nature" Layout)
+       ======================================================================= -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="trio-grid">
+        <!-- Left Tall Portrait 1 -->
+        <div class="trio-portrait caustic-stage shimmer-card reveal is-visible">
+          <canvas class="caustic-canvas caustic-overlay-soft" data-caustic-mode="soft" aria-hidden="true" width="180" height="184"></canvas>
+          <img src="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/hero-skin.jpg" alt="수분광 피부 연출" style="object-position: 72% center;">
+          <span class="trio-label">01 · Dewy Caustic Finish</span>
+        </div>
+
+        <!-- Center Tall Portrait 2 -->
+        <div class="trio-portrait shimmer-card reveal is-visible">
+          <img src="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/lumina-cushion.jpg" alt="루미나 쿠션 크리스탈 케이스와 물방울" style="object-position: center 58%;">
+          <span class="trio-label">02 · Crystal Leaf Compact</span>
+        </div>
+
+        <!-- Right Copy + Landscape Texture -->
+        <div class="trio-right reveal is-visible">
+          <div style="padding-top: 8px;">
+            <span class="eyebrow">03 · TEXTURE &amp; FORMULA</span>
+            <h2 class="editorial-h2" style="margin-bottom: 14px;">
+              Pure glow<br>by water &amp; leaf
+            </h2>
+            <p class="lead-copy" style="font-size: 0.95rem; margin-bottom: 14px;">
+              가볍게 두드리는 순간 수분 방울이 터지듯 쿨링감이 퍼지고,
+              보태니컬 진정 성분과 부드러운 세럼 크림 제형이 피부를 편안하게 감싸줍니다.
+            </p>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-muted);">
+              인위적인 오일 광택이 아닌, 물속의 빛처럼 맑고 투명하게 비치는 내추럴 글로우 텍스처.
+            </p>
+          </div>
+
+          <div class="trio-landscape shimmer-card">
+            <img src="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/texture-dew.jpg" alt="루미나 쿠션 크림 에센스 텍스처와 물방울">
+            <span class="trio-label">03 · Serum Emulsion Texture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 4: Giant "new" Watermark + Interactive Shade Selector
+       ======================================================================= -->
+  <section id="shades" class="watermark-section caustic-stage">
+    <canvas class="caustic-canvas caustic-overlay-soft" data-caustic-mode="soft" aria-hidden="true" width="1138" height="316"></canvas>
+
+    <div class="container" style="position: relative; z-index: 2;">
+      <p class="giant-watermark" aria-hidden="true">new</p>
+
+      <div class="shade-showcase-card reveal is-visible">
+        <div class="shade-preview-box">
+          <div class="shade-preview-img shimmer-card">
+            <img src="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/texture-dew.jpg" alt="선택된 쉐이드 텍스처 프리뷰">
+            <div id="shadeVeil" class="shade-tint-veil" style="background-color: #F7EFE4;"></div>
+          </div>
+          <div style="margin-top: 16px; display: flex; justify-content: space-between; align-items: center; text-align: left; gap: 12px;">
+            <div>
+              <span id="shadeCode" style="display: block; font-size: 0.75rem; letter-spacing: 0.12em; color: var(--aqua-deep); font-weight: 700;">
+                SHADE 21 · BEST SELLER
+              </span>
+              <strong id="shadeName" style="font-size: 1.05rem; color: var(--ink);">21 Ivory Petal (아이보리 페탈)</strong>
+            </div>
+            <span id="shadeToneBadge" class="guide-badge" style="margin: 0;">Neutral Light</span>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow">04 · SHADE SPECTRUM &amp; FINISH</span>
+          <h2 class="editorial-h2-kr" style="margin-bottom: 10px;">
+            피부 톤에 맑게 스며드는 4가지 쉐이드
+          </h2>
+          <p id="shadeDesc" class="lead-copy" style="font-size: 0.94rem; margin-bottom: 14px;">
+            노란기와 붉은기를 자연스럽게 정돈해 주는 맑은 뉴트럴 아이보리 톤으로, 한국인 피부에 가장 화사하게 어우러집니다.
+          </p>
+
+          <div class="swatch-selector" role="group" aria-label="쿠션 쉐이드 선택">
+            <button type="button" class="shade-btn" data-code="SHADE 00 · ESSENCE PRIMER" data-name="00 Clear Dew (클리어 듀)" data-badge="Translucent" data-desc="색감 없이 맑은 수분광과 피부 결만 정돈해 주는 투명 수분 프라이머 쿠션입니다." data-color="#EAF3F5" data-hydration="98" data-glow="96" data-cover="40">
+              <span class="shade-circle" style="background: #EAF3F5;"></span>
+              <span>00 Clear Dew</span>
+            </button>
+
+            <button type="button" class="shade-btn" data-code="SHADE 19 · BRIGHT COOL" data-name="19 Porcelain Mist (포슬린 미스트)" data-badge="Fair Rosy" data-desc="맑은 핑크 베이스가 화사한 생기를 더해주는 밝은 17~19호 퓨어 포슬린 톤입니다." data-color="#F7EAE3" data-hydration="95" data-glow="93" data-cover="78">
+              <span class="shade-circle" style="background: #F7EAE3;"></span>
+              <span>19 Porcelain Mist</span>
+            </button>
+
+            <button type="button" class="shade-btn active" data-code="SHADE 21 · BEST SELLER" data-name="21 Ivory Petal (아이보리 페탈)" data-badge="Neutral Light" data-desc="노란기와 붉은기를 자연스럽게 정돈해 주는 맑은 뉴트럴 아이보리 톤으로, 한국인 피부에 가장 화사하게 어우러집니다." data-color="#F3E5D5" data-hydration="96" data-glow="94" data-cover="82">
+              <span class="shade-circle" style="background: #F3E5D5;"></span>
+              <span>21 Ivory Petal</span>
+            </button>
+
+            <button type="button" class="shade-btn" data-code="SHADE 23 · WARM BEIGE" data-name="23 Warm Sand (웜 샌드)" data-badge="Natural Warm" data-desc="차분하고 건강한 윤기를 선사하는 내추럴 베이지 톤으로, 자연스러운 커버력을 원하는 22~23호에 적합합니다." data-color="#EAD4BE" data-hydration="94" data-glow="91" data-cover="86">
+              <span class="shade-circle" style="background: #EAD4BE;"></span>
+              <span>23 Warm Sand</span>
+            </button>
+          </div>
+
+          <div class="metric-bars">
+            <div class="metric-row">
+              <span>수분감</span>
+              <div class="metric-track"><div id="barHydration" class="metric-fill" style="width: 96%;"></div></div>
+              <span id="valHydration">96%</span>
+            </div>
+            <div class="metric-row">
+              <span>투명 윤광</span>
+              <div class="metric-track"><div id="barGlow" class="metric-fill" style="width: 94%;"></div></div>
+              <span id="valGlow">94%</span>
+            </div>
+            <div class="metric-row">
+              <span>밀착 커버</span>
+              <div class="metric-track"><div id="barCover" class="metric-fill" style="width: 82%;"></div></div>
+              <span id="valCover">82%</span>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <button type="button" id="wishlistBtn" class="pill-btn pill-btn-primary">
+              <span>선택 쉐이드 담기</span>
+              <span aria-hidden="true">✦</span>
+            </button>
+            <a href="http://127.0.0.1:4173/index.html" class="pill-btn pill-btn-outline">
+              <span>← 브랜드 소개 페이지로</span>
+            </a>
+          </div>
+          <div id="toastNote" class="toast-note" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="nav-brand" style="font-size: 1.1rem;">
+        <span>LUMINA</span>
+      </div>
+      <div class="footer-note">
+        Page 02 · Aqua Veil Botanical Cushion Showcase — <a href="http://127.0.0.1:4173/index.html" style="text-decoration: underline; color: var(--aqua-deep);">← 브랜드 소개 페이지 보기</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./LUMINA — Aqua Veil Botanical Cushion Showcase_files/caustics.js.다운로드"></script>
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.shade-btn');
+      const shadeCode = document.getElementById('shadeCode');
+      const shadeName = document.getElementById('shadeName');
+      const shadeBadge = document.getElementById('shadeToneBadge');
+      const shadeDesc = document.getElementById('shadeDesc');
+      const shadeVeil = document.getElementById('shadeVeil');
+
+      const barHydration = document.getElementById('barHydration');
+      const barGlow = document.getElementById('barGlow');
+      const barCover = document.getElementById('barCover');
+      const valHydration = document.getElementById('valHydration');
+      const valGlow = document.getElementById('valGlow');
+      const valCover = document.getElementById('valCover');
+
+      const wishlistBtn = document.getElementById('wishlistBtn');
+      const toastNote = document.getElementById('toastNote');
+      let currentShade = '21 Ivory Petal (아이보리 페탈)';
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          buttons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          currentShade = btn.dataset.name;
+          shadeCode.textContent = btn.dataset.code;
+          shadeName.textContent = btn.dataset.name;
+          shadeBadge.textContent = btn.dataset.badge;
+          shadeDesc.textContent = btn.dataset.desc;
+          shadeVeil.style.backgroundColor = btn.dataset.color;
+
+          barHydration.style.width = btn.dataset.hydration + '%';
+          valHydration.textContent = btn.dataset.hydration + '%';
+          barGlow.style.width = btn.dataset.glow + '%';
+          valGlow.textContent = btn.dataset.glow + '%';
+          barCover.style.width = btn.dataset.cover + '%';
+          valCover.textContent = btn.dataset.cover + '%';
+          toastNote.classList.remove('show');
+        });
+      });
+
+      wishlistBtn.addEventListener('click', () => {
+        toastNote.textContent = `✓ ${currentShade} 컬러가 위시리스트에 담겼습니다.`;
+        toastNote.classList.add('show');
+      });
+    })();
+  </script>
+
+
+</body></html>
